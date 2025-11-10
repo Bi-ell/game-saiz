@@ -1,0 +1,9 @@
+C:\Users\CASA\Documents\SharpDevelop Projects\Um Video Jogo\Um Video Jogo\bin\Debug\Um Video Jogo.exe.config
+C:\Users\CASA\Documents\SharpDevelop Projects\Um Video Jogo\Um Video Jogo\bin\Debug\Um Video Jogo.exe
+C:\Users\CASA\Documents\SharpDevelop Projects\Um Video Jogo\Um Video Jogo\bin\Debug\Um Video Jogo.pdb
+C:\Users\CASA\Documents\SharpDevelop Projects\Um Video Jogo\Um Video Jogo\obj\Debug\Um Video Jogo.csprojResolveAssemblyReference.cache
+C:\Users\CASA\Documents\SharpDevelop Projects\Um Video Jogo\Um Video Jogo\obj\Debug\Um_Video_Jogo.Form1.resources
+C:\Users\CASA\Documents\SharpDevelop Projects\Um Video Jogo\Um Video Jogo\obj\Debug\Um_Video_Jogo.MainForm.resources
+C:\Users\CASA\Documents\SharpDevelop Projects\Um Video Jogo\Um Video Jogo\obj\Debug\Um Video Jogo.csproj.GenerateResource.Cache
+C:\Users\CASA\Documents\SharpDevelop Projects\Um Video Jogo\Um Video Jogo\obj\Debug\Um Video Jogo.exe
+C:\Users\CASA\Documents\SharpDevelop Projects\Um Video Jogo\Um Video Jogo\obj\Debug\Um Video Jogo.pdb
